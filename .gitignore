@@ -1,0 +1,16 @@
+# Compiled files
+shell
+src/*.o
+
+# Logs
+*.log
+
+# macOS system files
+.DS_Store
+
+# Build folders
+build/
+
+# Editor settings
+.vscode/
+.idea/
